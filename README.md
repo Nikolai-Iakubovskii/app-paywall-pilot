@@ -5,7 +5,7 @@
 ### **A framework for designing App Store-compliant<br>subscription paywalls that convert.**
 
 <!-- meta:block readme_hero -->
-<sub>AI skill + knowledge base + executable tool. For iOS + Android. Built on 88 sourced 2026 benchmarks and platform changes (Adapty 16K apps · RevenueCat 115K apps · AppsFlyer 1.7B installs · Superwall 32M paywall views · Apple/Google store updates) and a 20-concept academic foundation (Kahneman + Layer 2). Flagship domain is **Paywall**; expansion to Onboarding / Retention / Growth / Pricing on the [roadmap](ROADMAP.md).</sub>
+<sub>AI skill + knowledge base + executable tool. For iOS + Android. Built on 98 sourced 2026 benchmarks and platform changes (Adapty 16K apps · RevenueCat 115K apps · AppsFlyer 1.7B installs · Superwall 32M paywall views · Apple/Google store updates) and a 20-concept academic foundation (Kahneman + Layer 2). Flagship domain is **Paywall**; expansion to Onboarding / Retention / Growth / Pricing on the [roadmap](ROADMAP.md).</sub>
 
 <br>
 
@@ -13,7 +13,7 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_%7C_Android-blue?style=for-the-badge)](#)
 [![Framework](https://img.shields.io/badge/Framework-Paywall-black?style=for-the-badge)](ROADMAP.md)
 [![Modules](https://img.shields.io/badge/Modules-16-purple?style=for-the-badge)](modules/)
-[![Sources](https://img.shields.io/badge/Sources-88-orange?style=for-the-badge)](sources.json)
+[![Sources](https://img.shields.io/badge/Sources-98-orange?style=for-the-badge)](sources.json)
 [![Academic](https://img.shields.io/badge/Academic-20_concepts-darkblue?style=for-the-badge)](modules/pricing-psychology.md)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 <!-- /meta:block -->

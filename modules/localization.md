@@ -25,6 +25,27 @@ Localization is the **#1 LTV win-rate test category** in Adapty's 2026 platform 
 
 ---
 
+## Regional Conversion and Prices (Adapty State of Paywalls 2026)
+
+Source: Adapty State of Paywalls 2026 report, https://adapty.io/state-of-paywalls/report/ (78,000 paywalls, 30,000+ apps; presented in the App Leaders by Adapty video of 2026-12-11). Source ids: `adapty-sop-2026-paywall-conversion-us-vs-europe`, `adapty-sop-2026-regional-categories-and-prices`, `adapty-sop-2026-top-decile-paywall-conversion`.
+
+| Fact | Number |
+|---|---|
+| Paywall viewer → paying user, typical | US 2.75% · Europe 1.38% |
+| Change over two years | Europe +18% · MEA +13% · LatAm +5% · US −14% (gap 2.7x → 2x) |
+| Top 10% start at | US >10% · Europe 5.7% · MEA 3.3% |
+| Typical annual price | $39.99 in the US, cheaper elsewhere (~$30 in LatAm) |
+| Typical weekly price | ~$6.99 almost everywhere; Europe highest at $8.06 |
+| Category rank shifts | Education #3 in the US, #7 in APAC/LatAm/MEA; Lifestyle grew in every non-US region (+55% Europe) |
+
+**Rules:**
+
+1. Do not copy the US paywall to every market. Localizing means language **plus** price, plan mix and trial per market.
+2. Judge each market against the top 10% of that market, not the US average.
+3. Annual and weekly move differently across regions: check both per market instead of one global price index.
+
+---
+
 ## App Store Pricing Strategy
 
 ### Option 1: Auto-tier ("Store rules")
@@ -226,6 +247,7 @@ iOS handles much of this via UIKit/SwiftUI semanticContentAttribute, but custom 
 
 - Adapty 2026 paywall experiments win rates: https://adapty.io/blog/paywall-experiments-playbook/
 - Adapty H&F regional pricing: https://adapty.io/blog/health-fitness-app-subscription-benchmarks/
+- Adapty State of Paywalls 2026 (regional conversion, prices, top-10% thresholds): https://adapty.io/state-of-paywalls/report/
 - AppsFlyer 2026 (geo growth): https://www.appsflyer.com/resources/reports/subscription-marketing/
 - Apple App Store new metadata languages: https://developer.apple.com/news/
 - Apple App Store Connect pricing: https://developer.apple.com/help/app-store-connect/manage-subscriptions/

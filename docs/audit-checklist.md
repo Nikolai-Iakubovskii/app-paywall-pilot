@@ -84,7 +84,21 @@ References: [pricing-psychology.md](../modules/pricing-psychology.md) + [categor
 - [ ] Tone matches market expectation (Sie/du in German, vous in French, formality in Japanese)
 - [ ] RTL flip tested for Arabic/Hebrew if shipping in MENA
 
+- [ ] Paywall, prices, plans and trials checked per market — not one US paywall shipped worldwide (Adapty State of Paywalls 2026)
+- [ ] Each market judged against its own top 10% (US >10%, Europe 5.7%, MEA 3.3% paywall conversion), not the US average
+
 References: [localization.md](../modules/localization.md). Adapty 2026: localization = 62.3% LTV win rate (highest).
+
+---
+
+## 5a. Trial and First Hour
+
+- [ ] Two numbers read per market: paywall view → trial start (typical 4.7%, US ~7%) and trial → paid (typical ~20%, US ~26%); the lower one decides where the first test goes ([decision-trees.md](../modules/decision-trees.md) Tree 0)
+- [ ] Trial explainer shown before the trial starts: what the user gets today, trial length, when billing starts (+12–36% revenue per user in winning tests)
+- [ ] First hour of the trial reaches the aha moment (32% of trials cancel in the first hour, 44% within 24 h)
+- [ ] Trial length matches the plan: 3 days on weekly, 7 days on monthly/annual
+
+Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/report/ (source ids `adapty-sop-2026-*` in [sources.json](../sources.json)).
 
 ---
 

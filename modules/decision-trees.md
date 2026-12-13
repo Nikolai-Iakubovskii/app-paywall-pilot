@@ -4,6 +4,33 @@ When you face a common paywall problem, follow the tree. Each node references th
 
 ---
 
+## Tree 0: Where Is the Money Leaking? (Two Numbers First)
+
+Read two numbers per market before choosing any test. Benchmarks: Adapty State of Paywalls 2026 (78,000 paywalls, 30,000+ apps; source ids `adapty-sop-2026-trial-funnel-benchmarks`, `adapty-sop-2026-early-trial-cancellations`).
+
+```
+1. Paywall view → trial start   (typical 4.7%, US ~7%)
+2. Trial start → paid           (typical ~20%, US ~26%)
+
+Q: Is (1) below the benchmark for this market?
+├── YES → The PAYWALL is the leak. First tests go there:
+│         trial structure (60% win) → plan duration (59%) → localize for the
+│         top market (62%). See Tree 7.
+│
+└── NO → Q: Is (2) below the benchmark?
+          ├── YES → You lose people AFTER the trial starts, mostly fast:
+          │         44% of trials cancel within 24 h, 32% in the first hour
+          │         (Europe 55% within a day, US 40%, MEA 34%). See Tree 3.
+          │
+          └── NO → Compare with the top 10% of YOUR region, not the US average
+                    (top-10% paywall conversion: US >10%, Europe 5.7%, MEA 3.3%;
+                    `adapty-sop-2026-top-decile-paywall-conversion`).
+```
+
+Category note: health & fitness has the lowest trial start rate outside the US (as low as 1.46%) but the highest trial → paid (up to 33% in the US) — getting people to try is the problem, not the product.
+
+---
+
 ## Tree 1: Choosing an Access Model
 
 ```
@@ -58,7 +85,20 @@ Q: Is paywall placed before user understands the value?
 ## Tree 3: Diagnosing Low Trial-to-Paid Conversion
 
 ```
-Symptom: Trial→paid below benchmark (global 25.6%, H&F 35–40% per Adapty/RC 2026)
+Symptom: Trial→paid below benchmark (global 25.6%, H&F 35–40% per Adapty/RC 2026;
+Adapty State of Paywalls 2026: typical ~20%, US ~26%)
+
+Q: When do the cancellations happen?
+├── Mostly in the first hour / day (typical: 32% of trials in the first hour,
+│   44% within 24 h — Adapty State of Paywalls 2026)
+│   → 1. Show a trial explainer BEFORE the trial starts: what they get today,
+│        how long the trial lasts, when billing starts.
+│        Source: `adapty-sop-2026-trial-explainer-lift` — +12–36% revenue per
+│        user in winning tests; only ~1/4 of top-100 trial paywalls show it.
+│   → 2. Use the first hour: onboard and reach the aha moment fast
+│        (first result, first workout, first edit).
+│
+└── Spread over the trial → continue below.
 
 Q: How long is your trial?
 ├── ≤4 days → Q: Is value obvious in this time?
@@ -68,6 +108,12 @@ Q: How long is your trial?
 │                       Source: RC 2026 — 5–9 day trials: 37.4% conversion
 │
 ├── 7 days → Trial length is OK; look elsewhere
+│
+├── Match length to the plan (Adapty State of Paywalls 2026,
+│   `adapty-sop-2026-trial-length-by-plan`): 3-day trials work better on
+│   weekly plans, 7-day on monthly and annual. Longer trials cut day-one
+│   cancellations but do not always convert better. RevenueCat's 2026
+│   length → conversion data above is across all plans; test on your own mix.
 │
 └── 30 days → Q: Are you in low-intent or behavior-change category?
               ├── YES (Strava, Headspace) → Trial length is OK
@@ -218,7 +264,14 @@ Use Adapty's 2026 win-rate ranking. Tests with low base rates are not worth runn
    └── YES ↓
 
 6. Now (and only now) test visual/copy (34.6% win rate)
+   When design does win, animation and stronger visuals lifted revenue per
+   user by 16–34% (`adapty-sop-2026-design-winning-lift-16-34`).
 ```
+
+Adapty State of Paywalls 2026 (78,000 paywalls) repeats the order with rounded
+rates — localization 62%, trial 60%, plan duration 59%, price 46%, design and
+copy 35% (`adapty-sop-2026-test-win-rates`). Run the order **per market**: one
+paywall shipped worldwide is not "done" (see [localization.md](localization.md)).
 
 **Sample size minimum:** 200 subscriptions per variant (Adapty 2026, vendor_blog).
 
