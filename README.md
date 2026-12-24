@@ -5,15 +5,15 @@
 ### **A framework for designing App Store-compliant<br>subscription paywalls that convert.**
 
 <!-- meta:block readme_hero -->
-<sub>AI skill + knowledge base + executable tool. For iOS + Android. Built on 98 sourced 2026 benchmarks and platform changes (Adapty 16K apps · RevenueCat 115K apps · AppsFlyer 1.7B installs · Superwall 32M paywall views · Apple/Google store updates) and a 20-concept academic foundation (Kahneman + Layer 2). Flagship domain is **Paywall**; expansion to Onboarding / Retention / Growth / Pricing on the [roadmap](ROADMAP.md).</sub>
+<sub>AI skill + knowledge base + executable tool. For iOS + Android. Built on 106 sourced 2026 benchmarks and platform changes (Adapty 16K apps · RevenueCat 115K apps · AppsFlyer 1.7B installs · Superwall 32M paywall views · Apple/Google store updates) and a 20-concept academic foundation (Kahneman + Layer 2). Flagship domain is **Paywall**; expansion to Onboarding / Retention / Growth / Pricing on the [roadmap](ROADMAP.md).</sub>
 
 <br>
 
 [![Version](https://img.shields.io/badge/Version-4.0.0-brightgreen?style=for-the-badge)](https://github.com/Nikolai-Iakubovskii/app-paywall-pilot/releases)
 [![Platform](https://img.shields.io/badge/Platform-iOS_%7C_Android-blue?style=for-the-badge)](#)
 [![Framework](https://img.shields.io/badge/Framework-Paywall-black?style=for-the-badge)](ROADMAP.md)
-[![Modules](https://img.shields.io/badge/Modules-16-purple?style=for-the-badge)](modules/)
-[![Sources](https://img.shields.io/badge/Sources-98-orange?style=for-the-badge)](sources.json)
+[![Modules](https://img.shields.io/badge/Modules-17-purple?style=for-the-badge)](modules/)
+[![Sources](https://img.shields.io/badge/Sources-106-orange?style=for-the-badge)](sources.json)
 [![Academic](https://img.shields.io/badge/Academic-20_concepts-darkblue?style=for-the-badge)](modules/pricing-psychology.md)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 <!-- /meta:block -->
@@ -77,6 +77,7 @@ Concrete jobs-to-be-done. Match your situation; the framework activates the rele
 | **Apple just rejected you.** | "I got rejected for Guideline 3.1.2. Help me fix it." | Compliance triage · toggle-paywall migration playbook · field-report decision tree |
 | **You don't know if your numbers are good.** | "Install→trial 9%, trial→paid 22%, refund 6%. Are these OK?" | Indie Dev FAQ · category benchmarks · performance grading |
 | **You need to know if you'll be profitable.** | "I have 40k installs, $3 CPI, annual $79.99 / monthly $9.99 (50/50). Will I break even?" | Unit Economics Calculator (Python + module) · ROAS projection · what-if scenarios |
+| **Your buy button is cut off on small phones.** | "My Adapty paywall looks fine in the builder, but on a small Android in Arabic the button is under the system bar." | Flow Builder Field Guide · test matrix · shrink guards and height caps · pre-publish checklist |
 | **You don't know what to test next.** | "I have 2 weeks before launch. What's the highest-leverage test?" | Decision-tree #7 (test priority) · Adapty 2026 win rates · sample-size minimums |
 | **You want to copy what big apps do.** | "How does Calm/Noom/Cal AI/Tinder structure their paywall?" | Annotated big-app teardowns with sources |
 | **Your trial-to-paid is low.** | "Trial-to-paid is 18% — why?" | Decision-tree #3 · Blinkist Trial Timeline pattern · notifications-lifecycle |
@@ -143,6 +144,7 @@ The **Skill layer** is split into a core [SKILL.md](SKILL.md) plus deep-dive mod
 | [decision-trees.md](modules/decision-trees.md) | 10 diagnostic flowcharts: access model choice, low-conversion triage, plan architecture, surface choice, when-to-test priority, compliance triage, refund diagnosis, vendor-data conflict resolution |
 | [category-deep-dives.md](modules/category-deep-dives.md) | Per-category economics for Health & Fitness, Gaming, Productivity, Lifestyle, Education, AI, Photo & Video, Travel, Shopping, B2B; geography cuts NA / Western Europe / IN-SEA |
 | [screen-anatomy.md](modules/screen-anatomy.md) | Visual hierarchy, F-pattern layout, thumb zone, spacing rhythm, pricing block anatomy, accessibility (WCAG AA, Dynamic Type, VoiceOver), dark mode, safe areas, loading and error states |
+| [flow-builder-field-guide.md](modules/flow-builder-field-guide.md) | What breaks after a remote paywall leaves the builder: 360x640 dp test matrix, shrink guards, tall scripts on Android 15+, close button, builder traps, config weight, safe rollout as arm B, reading the result, pre-publish checklist |
 | [localization.md](modules/localization.md) | Adapty 2026 4.4x pricing variance data, App Store auto-tier vs manual per-territory vs geo-tier strategy with cost/benefit, Apple 2026 metadata languages, copy length expansion factors, formality, RTL, number formatting, cultural trust signals |
 | [android-parity.md](modules/android-parity.md) | Play Billing Library v9 concepts (Base Plan + Offers), EU DMA alternative billing, Android refund reality (RC: 31% involuntary failures vs iOS 14%), AppsFlyer 2026 Android growth (4x faster than iOS), Play Age Signals watchouts |
 | [unit-economics-calculator.md](modules/unit-economics-calculator.md) | Conversational LTV / ARPU / ROAS / breakeven calculator with default retention multipliers, performance grading thresholds, expert advice engine with 11 conditional recommendations, scenario modeling, full worked example |

@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Added
+- `modules/flow-builder-field-guide.md`: what breaks after a remote paywall leaves the builder, from reworking live Adapty Flows. 360x640 dp test matrix, order of height cuts, shrink guards, height caps for tall scripts on Android 15+, close button, builder traps, config weight, safe rollout as arm B, reading the result, pre-publish checklist. Routed from `SKILL.md`, `reference-routing.md`, a new Pareto card `remote_paywall_real_phone_fit` and a golden prompt; short notes in `screen-anatomy.md`, `localization.md`, `android-parity.md` and the audit checklist
+- 8 sources: Android 14/15/16 text and system-bar changes, Adapty layouts, load timeout, custom-tag fallback and default audience, one maintainer field observation
 - Adapty State of Paywalls 2026 (78,000 paywalls, 30,000+ apps; https://adapty.io/state-of-paywalls/report/): 10 sources `adapty-sop-2026-*`; Tree 0 "where is the money leaking" (paywall view → trial, trial → paid); first-hour and trial-explainer steps and trial length by plan in Tree 3; per-market test order and design-win lift in Tree 7; regional conversion, prices and top-10% thresholds in `localization.md`; audit checklist section 5a
 - `docs/compliance-watchlist-2026.md`: dated 2026 store/law changes for subscriptions (EU withdrawal function, UK DMCCA, Apple multiseat, Play Billing 8, Play chargebacks, eligibility discounts, Digital Fairness Act) and six pre-submission code scans; routed from `compliance` mode, Tree 8 and the audit checklist
 - `framework-meta.json` as single source of truth for version, counts, canonical research brief, and calculator paths

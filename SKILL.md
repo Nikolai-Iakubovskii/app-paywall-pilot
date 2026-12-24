@@ -126,6 +126,7 @@ Common routes:
 | Category economics | [modules/category-deep-dives.md](modules/category-deep-dives.md) |
 | Unit economics | [modules/unit-economics-calculator.md](modules/unit-economics-calculator.md), [tools/ltv-calculator.py](tools/ltv-calculator.py) |
 | Localization | [modules/localization.md](modules/localization.md) |
+| Remote paywall on real phones: small screens, large text, Arabic, weight, rollout | [modules/flow-builder-field-guide.md](modules/flow-builder-field-guide.md) |
 | Android | [modules/android-parity.md](modules/android-parity.md) |
 | Acquisition/CAC | [modules/cac-acquisition.md](modules/cac-acquisition.md) |
 | Onboarding handoff | [modules/onboarding-paywall-handoff.md](modules/onboarding-paywall-handoff.md) |

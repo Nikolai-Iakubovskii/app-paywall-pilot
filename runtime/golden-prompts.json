@@ -64,6 +64,14 @@
       "max_references": 1,
       "must_include": ["Pattern", "Transfer rule"],
       "must_not_include": ["12-section"]
+    },
+    {
+      "id": "remote_paywall_button_hidden",
+      "prompt": "My Adapty paywall looks fine in the builder, but on a small Android phone in Arabic the buy button is under the system bar.",
+      "expected_mode": "implementation",
+      "max_references": 3,
+      "must_include": ["360x640", "price", "copy"],
+      "must_not_include": ["shrink the price", "edit the live paywall first"]
     }
   ]
 }

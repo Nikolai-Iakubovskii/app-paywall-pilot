@@ -252,6 +252,39 @@
         "modules/unit-economics-calculator.md",
         "tools/ltv-calculator.py"
       ]
+    },
+    {
+      "id": "remote_paywall_real_phone_fit",
+      "mode": "implementation",
+      "use_when": [
+        "User's provider-builder paywall (Adapty, RevenueCat, Superwall) is cut, overlaps or hides the button on some phones",
+        "User asks to check a remote paywall on small screens, large text, Arabic or a slow network before publishing"
+      ],
+      "ask_if_missing": [
+        "provider, SDK version and Android target SDK",
+        "screenshot with screen size, language, text size and navigation mode",
+        "is the wall live or inside a running test"
+      ],
+      "question_template": "Send: 1) a screenshot plus phone, language and text size, 2) provider + SDK version, 3) is the wall live or in a test.",
+      "default_action": "Reproduce at 360x640 dp with three system buttons at text 1.0 and 1.3. Take height from gaps and empty picture edges first, add shrink guards to side lines, cap tall scripts, keep the billed amount and button untouched. Edit a copy or a test placement, never the live wall first.",
+      "output_contract": [
+        "What is cut and where",
+        "Cause",
+        "Smallest layout fix",
+        "What was checked and what was not",
+        "Rollout and way back",
+        "Sources"
+      ],
+      "source_ids": [
+        "android-15-16-edge-to-edge-enforced",
+        "android-15-16-elegant-text-height",
+        "android-14-font-scale-200",
+        "adapty-flow-layouts-size-categories"
+      ],
+      "load_if_needed": [
+        "modules/flow-builder-field-guide.md",
+        "modules/screen-anatomy.md"
+      ]
     }
   ]
 }

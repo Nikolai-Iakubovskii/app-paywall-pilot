@@ -118,6 +118,15 @@ Play allows external web checkout globally (post Google v. Epic settlement) with
 
 ---
 
+## Layout: Two Changes That Hide the Buy Button
+
+- **Edge to edge** (target Android 15+): content draws under the system bars unless insets are applied (source: `android-15-16-edge-to-edge-enforced`).
+- **Taller Arabic, Thai, Indic and other scripts** (same target): `elegantTextHeight` is on by default, and cannot be turned off when targeting Android 16 (source: `android-15-16-elegant-text-height`).
+
+Both arrive with a target SDK bump, with no change to the paywall. Re-check the paywall on 360x640 dp with three system buttons after every bump: [flow-builder-field-guide.md](flow-builder-field-guide.md).
+
+---
+
 ## Tooling
 
 | Tool | iOS | Android |

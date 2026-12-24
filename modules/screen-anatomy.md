@@ -173,7 +173,7 @@ Modern apps support both. Don't ship a paywall that breaks in dark mode.
 
 ### Dynamic Type
 
-iOS users can scale system text size up to 200%+. Test paywall at largest accessibility size — does it still fit?
+iOS users can scale system text size up to 200%+, and Android 14+ goes to 200% too (source: `android-14-font-scale-200`). Test paywall at largest accessibility size — does it still fit? Which lines may shrink and which must not: [flow-builder-field-guide.md](flow-builder-field-guide.md), "Text That Must Fit".
 
 ---
 
@@ -203,6 +203,11 @@ iOS users can scale system text size up to 200%+. Test paywall at largest access
 - Left/right: respect notch on landscape (rare on paywalls)
 
 If paywall has full-bleed hero image, add gradient overlay behind status bar text.
+
+### Android
+
+- Apps targeting Android 15+ draw behind the system bars by default (source: `android-15-16-edge-to-edge-enforced`): apply insets, or the CTA ends up under the navigation bar.
+- Test with three system buttons on 360x640 dp, not only with gestures. Matrix and commands: [flow-builder-field-guide.md](flow-builder-field-guide.md).
 
 ---
 

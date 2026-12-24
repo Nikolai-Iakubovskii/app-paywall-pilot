@@ -115,7 +115,12 @@ Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/repor
 - [ ] Safe areas respected (status bar, dynamic island, home indicator)
 - [ ] No information conveyed by color alone (colorblind users)
 
-References: [screen-anatomy.md](../modules/screen-anatomy.md).
+- [ ] Android at 360x640 dp with three system buttons: whole buy button visible at text 1.0 and 1.3
+- [ ] Longest price string and longest language checked: billed amount never cut
+- [ ] Arabic checked on Android 15+ (taller lines), close button clear of the picture
+- [ ] Remote paywall seen in a native render or on a device, not only in the builder preview
+
+References: [screen-anatomy.md](../modules/screen-anatomy.md), [flow-builder-field-guide.md](../modules/flow-builder-field-guide.md) (full pre-publish list for provider builders).
 
 ---
 

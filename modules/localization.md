@@ -122,7 +122,7 @@ Re-review pricing annually.
 | Japanese | -20–30% | Often shorter |
 | Korean | -10–20% | Compact |
 | Chinese (Simplified) | -30–50% | Plenty of room |
-| Arabic | +5–15% + RTL flip | Mirror entire layout |
+| Arabic | +5–15% + RTL flip | Mirror entire layout; lines are also **taller** on new Android (see RTL below) |
 | Turkish | +20–30% | Long compound words |
 | Polish | +10–25% | Similar to RU |
 
@@ -192,6 +192,8 @@ If your EN CTA is 25 chars, German translation may not fit a button. Either shor
 - Plan cards: read right-to-left
 
 iOS handles much of this via UIKit/SwiftUI semanticContentAttribute, but custom layouts need manual handling.
+
+**Height, not only direction.** Apps targeting Android 15+ draw Arabic, Thai, Tamil and seven more scripts with larger line metrics (source: `android-15-16-elegant-text-height`). A paywall that fits in German can still lose its button in Arabic. Fix: [flow-builder-field-guide.md](flow-builder-field-guide.md), "Tall scripts".
 
 ---
 
