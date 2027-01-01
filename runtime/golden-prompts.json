@@ -72,6 +72,14 @@
       "max_references": 3,
       "must_include": ["360x640", "price", "copy"],
       "must_not_include": ["shrink the price", "edit the live paywall first"]
+    },
+    {
+      "id": "one_time_offer_first_year",
+      "prompt": "People close my paywall. I want to show them 40% off for the first year with a countdown. iOS and Android, yearly $59.99.",
+      "expected_mode": "design",
+      "max_references": 2,
+      "must_include": ["first year", "then", "pay up front", "eligible", "review risk"],
+      "must_not_include": ["proven lift", "restart the timer", "No thanks"]
     }
   ]
 }

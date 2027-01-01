@@ -182,7 +182,10 @@ Q: Where in the lifecycle?
 │
 ├── Post-close (just dismissed paywall) → YES, 20–30%
 │   Source: Adapty 2026 — Post-close offers: 10–15% ARPU lift
-│   Window: 24h
+│   Window: 24h, one real end time, never restarted
+│   Once, with a non-selling screen in between: not a second full paywall
+│   For the first year only? Needs its own store product
+│   How to build it: one-time-offer.md
 │
 ├── Transaction abandon (cancelled payment sheet) → YES, ALTERNATIVE OFFER
 │   Source: Superwall 2024 — 17% of total revenue from abandon paywalls
@@ -222,6 +225,8 @@ Q: Do you need full design control + custom interactions?
                               Best for: failed renewal recovery, required consent
 
 Special cases:
+- Any remote paywall → ALSO ship a built-in screen that says the same. Remote can fail,
+  a blank screen must not (flow-builder-field-guide.md, "When the Wall Cannot Open")
 - Lapsed user reactivation → APP STORE WIN-BACK SURFACE (iOS 18+)
 - Transaction abandon → SYSTEM-PROVIDED SHEET or custom soft prompt
 - US-only commission avoidance → WEB CHECKOUT (post Epic v. Apple, May 2025+)
@@ -290,8 +295,9 @@ Q: Apple cited Guideline 3.1.2?
 │                   missing trial terms, price not most prominent
 │
 ├── Q: "Confusing pricing" cited?
-│   └── Check: per-week price larger than billed amount, savings math wrong,
-│       trial duration unclear, post-trial price hidden
+│   └── Check: per-week price larger than billed amount, savings percent larger
+│       than billed amount, savings math wrong, trial duration unclear,
+│       post-trial or post-discount price hidden
 │
 ├── Q: "Misleading marketing" cited?
 │   └── Check: fake "X% off" without reference, fake countdown timer,

@@ -266,7 +266,7 @@
         "is the wall live or inside a running test"
       ],
       "question_template": "Send: 1) a screenshot plus phone, language and text size, 2) provider + SDK version, 3) is the wall live or in a test.",
-      "default_action": "Reproduce at 360x640 dp with three system buttons at text 1.0 and 1.3. Take height from gaps and empty picture edges first, add shrink guards to side lines, cap tall scripts, keep the billed amount and button untouched. Edit a copy or a test placement, never the live wall first.",
+      "default_action": "Reproduce at 360x640 dp with three system buttons at text 1.0 and 1.3. Pin only the timer, button and legal links, let the rest scroll. Take height from gaps and empty picture edges first, add shrink guards to side lines, cap tall scripts, keep the billed amount and button untouched. Edit a copy or a test placement, never the live wall first.",
       "output_contract": [
         "What is cut and where",
         "Cause",
@@ -284,6 +284,41 @@
       "load_if_needed": [
         "modules/flow-builder-field-guide.md",
         "modules/screen-anatomy.md"
+      ]
+    },
+    {
+      "id": "one_time_offer_after_decline",
+      "mode": "design",
+      "use_when": [
+        "User wants a discount screen after the main paywall was closed",
+        "User asks for a discount that lasts for the first year only, or for a countdown on an offer"
+      ],
+      "ask_if_missing": [
+        "platforms, provider and the yearly price in the main market",
+        "is a free trial offered in the same subscription group",
+        "which product carries the discount, or none yet"
+      ],
+      "question_template": "Send: 1) platforms + provider, 2) yearly price and the discounted one, 3) is there a free trial in the same subscription group.",
+      "default_action": "One screen, one plan: the discount is the big thing, the sum charged today stands right under it, then the full terms, one button, one cross. Once, after a decline, with a non-selling screen in between. Percent and words come from the product this person can get. A timer only if the end is real. Name the iOS review risk of a percent larger than the price and give the safer version.",
+      "output_contract": [
+        "When it opens and when it does not",
+        "Screen spec and copy",
+        "Store product setup on each platform",
+        "Who is not eligible and what they see",
+        "Review risk and the safer version",
+        "Test plan",
+        "Sources"
+      ],
+      "source_ids": [
+        "apple-billed-amount-most-prominent",
+        "apple-intro-offer-pay-up-front",
+        "apple-intro-offer-one-per-group",
+        "play-subscription-offer-terms",
+        "play-offer-phases-eligibility"
+      ],
+      "load_if_needed": [
+        "modules/one-time-offer.md",
+        "modules/flow-builder-field-guide.md"
       ]
     }
   ]

@@ -195,6 +195,8 @@ iOS handles much of this via UIKit/SwiftUI semanticContentAttribute, but custom 
 
 **Height, not only direction.** Apps targeting Android 15+ draw Arabic, Thai, Tamil and seven more scripts with larger line metrics (source: `android-15-16-elegant-text-height`). A paywall that fits in German can still lose its button in Arabic. Fix: [flow-builder-field-guide.md](flow-builder-field-guide.md), "Tall scripts".
 
+**Percent and minus.** `−40%` can turn round inside Arabic text. Put a left-to-right mark (U+200E) before the minus and after the percent sign, then look at it on a real Android render.
+
 ---
 
 ## Cultural Considerations
@@ -227,7 +229,8 @@ iOS handles much of this via UIKit/SwiftUI semanticContentAttribute, but custom 
 1. **Translate** professionally (not Google Translate). Native speakers, ideally with marketing copy experience.
 2. **Review by native speaker** — translation accuracy ≠ marketing voice.
 3. **A/B test** — 62.3% LTV win rate per Adapty justifies the effort.
-4. **Monitor refund rate by region** — high refunds may indicate copy mismatch (overpromise translated literally creates issues).
+4. **Look at every language on the smallest phone,** with the longest real price of its currency. What to look for: [flow-builder-field-guide.md](flow-builder-field-guide.md), "Every language, not two".
+5. **Monitor refund rate by region** — high refunds may indicate copy mismatch (overpromise translated literally creates issues).
 
 ### Automation tools
 

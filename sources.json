@@ -11,7 +11,7 @@
       "academic": "Peer-reviewed academic paper or established behavioral economics finding",
       "platform_capability": "Documented feature in StoreKit, App Store Connect, Google Play Billing, or third-party platform"
     },
-    "last_updated": "2026-12-24",
+    "last_updated": "2027-01-01",
     "schema_version": 2,
     "domains": {
       "paywall": "Current flagship domain for in-app subscription flows"
@@ -1443,6 +1443,90 @@
       "id": "maintainer-2026-12-one-screen-wall-360x640",
       "claim": "Five of five live one-screen paywalls did not fit a 360x640 dp Android screen with three-button navigation at normal text size: four lost the trust line or the legal links, one lost the buy button; fixing each took 51-131 pt of height",
       "tags": ["flow-builder", "small-phone", "android", "layout"]
+    },
+    {
+      "source": "Apple Developer: Auto-renewable Subscriptions, Billing amount",
+      "url": "https://developer.apple.com/app-store/subscriptions/",
+      "caveat": "Date is the day the page was read; the page compares savings with weekly or monthly plans and does not mention one-time discounts",
+      "date": "2027-01-01",
+      "scope": "App Store subscriptions",
+      "evidence_class": "apple_docs",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "apple-billed-amount-most-prominent",
+      "claim": "The amount that will be billed must be the most prominent pricing element in the purchase flow; a breakdown price or a saving compared with other plans goes in a subordinate position and size",
+      "tags": ["compliance", "pricing", "discount", "one-time-offer"]
+    },
+    {
+      "source": "App Store Connect Help: Set up introductory offers",
+      "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-introductory-offers-for-auto-renewable-subscriptions/",
+      "caveat": "Date is the day the page was read; the Subscriptions page says the offer shows on the product page when promoted",
+      "date": "2027-01-01",
+      "scope": "App Store subscriptions",
+      "evidence_class": "platform_capability",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "apple-intro-offer-pay-up-front",
+      "claim": "Introductory offers come in three types: free trial, pay up front, pay as you go; pay up front can last 1, 2, 3 or 6 months or 1 year, then the standard price is billed. The offer appears on the App Store product page for eligible users",
+      "tags": ["introductory-offer", "discount", "one-time-offer"]
+    },
+    {
+      "source": "App Store Connect Help: Set up introductory offers",
+      "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-introductory-offers-for-auto-renewable-subscriptions/",
+      "caveat": "Date is the day the page was read",
+      "date": "2027-01-01",
+      "scope": "App Store subscriptions",
+      "evidence_class": "platform_capability",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "apple-intro-offer-one-per-group",
+      "claim": "Each person can redeem one introductory offer per subscription group; a used free trial counts, so a second offer in the same group is not available to them",
+      "tags": ["introductory-offer", "eligibility", "one-time-offer"]
+    },
+    {
+      "source": "Google Play policy: Subscriptions",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9900533",
+      "caveat": "Date is the day the page was read",
+      "date": "2027-01-01",
+      "scope": "Google Play subscriptions",
+      "evidence_class": "platform_capability",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "play-subscription-offer-terms",
+      "claim": "Offer terms, cost, billing cycle and automatic renewal must be disclosed without any additional action by the user; showing only the introductory price, or an after-price that is hard to read, is listed as a violation",
+      "tags": ["compliance", "android", "introductory-offer", "one-time-offer"]
+    },
+    {
+      "source": "Play Console Help: Understanding subscriptions",
+      "url": "https://support.google.com/googleplay/android-developer/answer/12154973",
+      "caveat": "Date is the day the page was read",
+      "date": "2027-01-01",
+      "scope": "Google Play subscriptions",
+      "evidence_class": "platform_capability",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "play-offer-phases-eligibility",
+      "claim": "An offer on a base plan can have an introductory phase with a single payment, after which the base plan price applies; eligibility is new customer, upgrade, or developer determined, and an ineligible user can still buy the base plan",
+      "tags": ["android", "introductory-offer", "eligibility", "one-time-offer"]
+    },
+    {
+      "source": "Paywall Pilot maintainer: field work on a new wall",
+      "url": "https://github.com/Nikolai-Iakubovskii/app-paywall-pilot/blob/main/modules/flow-builder-field-guide.md",
+      "caveat": "One wall, simulator only; layout facts, not a conversion result",
+      "date": "2027-01-01",
+      "scope": "One subscription app, one wall in 35 languages, Adapty iOS SDK 4.3.2 in a simulator",
+      "evidence_class": "field_observation",
+      "domain": "paywall",
+      "status": "active",
+      "updated_at": "2027-01-01",
+      "id": "maintainer-2027-01-pinned-card-small-phone",
+      "claim": "With the whole card in the pinned footer, 320x568 and 360x592 screens cut the buy button and lost the legal links; pinning only the timer, button and links fixed it. On a slow network a heading drawn as a picture came later than the rest, so the same words were added as live text beneath",
+      "tags": ["flow-builder", "small-phone", "layout", "loading"]
     }
   ]
 }

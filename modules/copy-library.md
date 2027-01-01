@@ -171,6 +171,8 @@ Do not force this pattern when it makes the button too long. On small screens, "
 
 **Field Report / Best Practice:** Guilt-trip decline copy correlates with rejections in practitioner reports and reduces trust. Always offer dignified opt-out.
 
+**One exit is enough.** With a visible cross on the screen, skip the decline line. Two exits side by side add a choice and say nothing new. `Design Pattern`
+
 ---
 
 ## Social Proof Templates
@@ -220,6 +222,16 @@ Restore Purchase · Terms · Privacy
 
 Restore Purchase · Terms · Privacy
 ```
+
+### Discount for the first year only
+
+```
+[First year $35.99, then $59.99 a year. Cancel anytime.]
+
+Restore Purchase · Terms · Privacy
+```
+
+Both prices in one sentence, straight from the store. A discount that stays for ever says so: "$35.99 a year, renews yearly at this price." See [one-time-offer.md](one-time-offer.md).
 
 ### Reverse trial / soft paywall
 

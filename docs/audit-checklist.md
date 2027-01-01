@@ -35,8 +35,8 @@ Not formal rules, but observed rejection patterns.
 
 - [ ] Pricing font ≥16pt (RevenueFlo field threshold)
 - [ ] Close button visible immediately (NOT delayed >5s)
-- [ ] No two full paywalls back-to-back (use soft prompt instead — Superwall pattern)
-- [ ] Decline copy is neutral ("Maybe later" / "Not now"), not guilt-trip
+- [ ] No two full paywalls back-to-back (use a soft prompt — Superwall pattern — or a non-selling screen before a one-plan offer)
+- [ ] Decline copy, where there is one, is neutral ("Maybe later" / "Not now"), not guilt-trip. With a visible cross it is not needed
 - [ ] No hidden close button
 
 References: [decision-trees.md](../modules/decision-trees.md) Tree 8.
@@ -102,6 +102,19 @@ Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/repor
 
 ---
 
+## 5b. One-Time Offer (if you show one)
+
+- [ ] Shown once, only after a declined main paywall; one way out, visible at once
+- [ ] The sum charged today is the largest sum and stands directly under the discount; next year's price is in the same sentence
+- [ ] You know that a percent larger than the price is a review risk on iOS (`apple-billed-amount-most-prominent`), and have a second version ready
+- [ ] First-year discount: own product, eligibility checked, words and percent taken from that product
+- [ ] The timer counts to one saved end, also after a restart; after it the offer cannot be bought
+- [ ] App builds that do not know the product do not get the wall
+
+References: [one-time-offer.md](../modules/one-time-offer.md).
+
+---
+
 ## 6. Accessibility & Layout
 
 - [ ] Above-fold contains: close X, headline, plan card, CTA
@@ -115,10 +128,10 @@ Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/repor
 - [ ] Safe areas respected (status bar, dynamic island, home indicator)
 - [ ] No information conveyed by color alone (colorblind users)
 
-- [ ] Android at 360x640 dp with three system buttons: whole buy button visible at text 1.0 and 1.3
-- [ ] Longest price string and longest language checked: billed amount never cut
-- [ ] Arabic checked on Android 15+ (taller lines), close button clear of the picture
-- [ ] Remote paywall seen in a native render or on a device, not only in the builder preview
+- [ ] Small phones (320x568, 375x667, Android 360x640 with three system buttons): whole buy button and legal links visible at text 1.0, buy button at 1.3
+- [ ] Every shipped language looked at on the smallest phone, with its longest price: billed amount never cut
+- [ ] Arabic checked on Android 15+ (taller lines, minus and percent in order), close button clear of the picture
+- [ ] Remote paywall seen in the SDK version the app ships, with an empty and a full cache, not only in previews and renders
 
 References: [screen-anatomy.md](../modules/screen-anatomy.md), [flow-builder-field-guide.md](../modules/flow-builder-field-guide.md) (full pre-publish list for provider builders).
 
@@ -128,7 +141,8 @@ References: [screen-anatomy.md](../modules/screen-anatomy.md), [flow-builder-fie
 
 - [ ] Restore Purchase implemented and tested
 - [ ] Already-entitled user handled (don't show paywall to active subscriber)
-- [ ] Network failure UX (specific copy: "Couldn't connect. Try again.")
+- [ ] Paywall cannot load, or loads without products: a built-in screen says the same, never a blank or a dead end
+- [ ] Network failure during purchase (specific copy: "Couldn't connect. Try again.")
 - [ ] Purchase cancellation UX (silent return, no friction)
 - [ ] Analytics events fired: paywall_impression, dismissed, plan_selected, purchase_started/completed/failed
 - [ ] Server Notifications V2 wired (App Store) / RTDN (Play)

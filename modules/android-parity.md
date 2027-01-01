@@ -13,7 +13,7 @@ Use Play Billing Library 9.0.0+ for new Android implementation work when possibl
 | iOS | Android (Play Billing v9) |
 |-----|---------------------------|
 | Subscription Group | Base Plan + Offers |
-| Introductory Offer | Offer eligibility (NEW_SUBSCRIBER, etc.) |
+| Introductory Offer | Offer with a free or discounted first phase, plus eligibility (new customers, or decided by your app) |
 | Promotional Offer | Promotion code or developer-determined offer |
 | Offer Codes | Promo codes |
 | Win-Back Offers | Re-entry offer (separate setup) |
@@ -35,9 +35,13 @@ Subscription
 ├── Base Plan: monthly_premium ($9.99/month)
 │   ├── Offer: 7-day free trial (NEW_SUBSCRIBER)
 │   └── Offer: 50% off month 1 (EXISTING_NON_SUBSCRIBER)
-└── Base Plan: annual_premium ($59.99/year)
-    └── Offer: 14-day free trial (NEW_SUBSCRIBER)
+├── Base Plan: annual_premium ($59.99/year)
+│   └── Offer: 14-day free trial (NEW_SUBSCRIBER)
+└── Base Plan: annual_first_year ($59.99/year)
+    └── Offer: first year $35.99, one payment (developer determined)
 ```
+
+The last one is a discount for the first year only. It has a base plan of its own so that it never shows up on the main paywall: [one-time-offer.md](one-time-offer.md).
 
 ---
 

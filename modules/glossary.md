@@ -259,8 +259,9 @@ IBF Rate = Failed Renewals / Renewal Attempts
 - Multiple offers per base plan with different eligibility (NEW_SUBSCRIBER etc.)
 
 ### Intro Offer (Apple)
-- One per group per customer (lifetime)
-- Use for free trials and pay-as-you-go discounts
+- One per group per customer (lifetime); a free trial counts as one
+- Three types: free trial, pay as you go, pay up front
+- Pay up front for 1 year = a discount for the first year only ([one-time-offer.md](one-time-offer.md))
 
 ### Promotional Offer (Apple)
 - For existing/former subscribers

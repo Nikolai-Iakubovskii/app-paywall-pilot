@@ -682,6 +682,8 @@ Trigger → Action → Variable Reward → Investment loop. Practitioner synthes
 | Win-back (lapsed) | 30–50% | One-time | Medium — LTV erosion |
 | Aggressive win-back | 50%+ | One-time | High — train discount expectation |
 
+**For ever or for the first year only.** A cheaper yearly product keeps its discount at every renewal. A discount for the first year alone returns to the full price, and needs its own store product: a pay-up-front introductory offer on the App Store, a one-year offer phase on Google Play. Setup, eligibility and wording: [one-time-offer.md](one-time-offer.md).
+
 **Apple Rule:** Discount must reference a real higher price (no fictional "list price"). "Save 50%" requires both prices to be real and current.
 
 ---

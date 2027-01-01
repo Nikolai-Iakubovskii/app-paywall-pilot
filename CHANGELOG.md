@@ -3,6 +3,10 @@
 ## [Unreleased]
 
 ### Added
+- `modules/one-time-offer.md`: the discount after a declined paywall. When to show it, what stands on it and what to leave out, what Apple and Google say about a percent larger than the price, a discount for the first year only as its own store product on both stores, eligibility, words that follow the product, an honest deadline, old app builds, checklist. Routed from `SKILL.md`, `reference-routing.md`, Tree 5, a new Pareto card `one_time_offer_after_decline`, a golden prompt and audit checklist section 5b
+- `modules/flow-builder-field-guide.md`: what to pin and what scrolls, headings drawn as pictures, every language, checking in the SDK you ship (host app, throwaway placement, empty and full cache), motion, a built-in screen for when the wall cannot open, picking the look from pictures first
+- Labels `Field Observation` and `Design Pattern` defined in `SKILL.md` and README: neither is a claim about conversion
+- 6 sources: Apple billed amount and introductory offers, Google Play offer terms and phases, one maintainer field observation
 - `modules/flow-builder-field-guide.md`: what breaks after a remote paywall leaves the builder, from reworking live Adapty Flows. 360x640 dp test matrix, order of height cuts, shrink guards, height caps for tall scripts on Android 15+, close button, builder traps, config weight, safe rollout as arm B, reading the result, pre-publish checklist. Routed from `SKILL.md`, `reference-routing.md`, a new Pareto card `remote_paywall_real_phone_fit` and a golden prompt; short notes in `screen-anatomy.md`, `localization.md`, `android-parity.md` and the audit checklist
 - 8 sources: Android 14/15/16 text and system-bar changes, Adapty layouts, load timeout, custom-tag fallback and default audience, one maintainer field observation
 - Adapty State of Paywalls 2026 (78,000 paywalls, 30,000+ apps; https://adapty.io/state-of-paywalls/report/): 10 sources `adapty-sop-2026-*`; Tree 0 "where is the money leaking" (paywall view → trial, trial → paid); first-hour and trial-explainer steps and trial length by plan in Tree 3; per-market test order and design-win lift in Tree 7; regional conversion, prices and top-10% thresholds in `localization.md`; audit checklist section 5a
@@ -13,6 +17,7 @@
 - `tests/test_ltv_calculator.py` for calculator regression coverage
 
 ### Changed
+- Corrected by newer field work: native renders are no longer enough as the last check; benefits that fade in are for native code only, never in a provider builder; the hero loop is no longer capped at 3 s; a decline line is dropped where a cross is visible; legal links are pinned under the button; an offer after a closed paywall may be a full screen if a non-selling one stands between
 - README / SKILL / ROADMAP now point to `outputs/2026-paywall-research-v2.md` as canonical brief; legacy brief kept for history
 - SKILL taxonomy corrected from "three axes" to four axes
 - SKILL data-source section slimmed down to routing guidance instead of duplicating source database

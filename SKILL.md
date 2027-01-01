@@ -95,6 +95,8 @@ Use labels:
 | `Operator Insight` | Practitioner/vendor claim without open method |
 | `Hypothesis` | Needs validation in this app |
 
+Two labels make no claim about conversion: `Field Observation` is an engineering fact seen on a screen or in production, `Design Pattern` is a rule we build by with no measured effect yet. Never present either as a lift.
+
 For numeric claims, prefer:
 
 ```bash
@@ -126,7 +128,8 @@ Common routes:
 | Category economics | [modules/category-deep-dives.md](modules/category-deep-dives.md) |
 | Unit economics | [modules/unit-economics-calculator.md](modules/unit-economics-calculator.md), [tools/ltv-calculator.py](tools/ltv-calculator.py) |
 | Localization | [modules/localization.md](modules/localization.md) |
-| Remote paywall on real phones: small screens, large text, Arabic, weight, rollout | [modules/flow-builder-field-guide.md](modules/flow-builder-field-guide.md) |
+| Remote paywall on real phones: small screens, languages, motion, fallback, checking in the SDK, rollout | [modules/flow-builder-field-guide.md](modules/flow-builder-field-guide.md) |
+| One-time offer after a declined paywall, discount for the first year only | [modules/one-time-offer.md](modules/one-time-offer.md) |
 | Android | [modules/android-parity.md](modules/android-parity.md) |
 | Acquisition/CAC | [modules/cac-acquisition.md](modules/cac-acquisition.md) |
 | Onboarding handoff | [modules/onboarding-paywall-handoff.md](modules/onboarding-paywall-handoff.md) |

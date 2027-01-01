@@ -28,7 +28,8 @@ Load the smallest set of references that answers the task. Do not load README or
 | Toggle-paywall migration | [docs/migrations/from-toggle-paywall.md](../docs/migrations/from-toggle-paywall.md) |
 | Copy variants | [modules/copy-library.md](../modules/copy-library.md) |
 | Layout/accessibility | [modules/screen-anatomy.md](../modules/screen-anatomy.md) |
-| Provider builder paywall (Adapty Flow and similar): cut or hidden button, small phone, large text, Arabic height, weight, safe rollout | [modules/flow-builder-field-guide.md](../modules/flow-builder-field-guide.md) |
+| Provider builder paywall (Adapty Flow and similar): cut or hidden button, small phone, large text, languages, motion, fallback, checking in the SDK, safe rollout | [modules/flow-builder-field-guide.md](../modules/flow-builder-field-guide.md) |
+| One-time offer after a declined paywall, first-year-only discount, honest timer | [modules/one-time-offer.md](../modules/one-time-offer.md) |
 | Localization/geo-pricing | [modules/localization.md](../modules/localization.md) |
 | Android parity | [modules/android-parity.md](../modules/android-parity.md) |
 | Acquisition/CAC | [modules/cac-acquisition.md](../modules/cac-acquisition.md) |

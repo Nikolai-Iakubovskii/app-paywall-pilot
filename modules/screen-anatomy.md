@@ -55,7 +55,7 @@ Acceptable below-fold:
 - FAQ
 - Testimonials
 - Long-form social proof
-- Restore Purchase / Terms / Privacy
+- Restore Purchase / Terms / Privacy (safer: pinned under the button, so no screen size can lose them)
 
 **Apple Rule:** Restore Purchase, Terms, and Privacy must be **accessible**, not necessarily above fold. Below-fold is OK if reachable by scroll.
 
@@ -215,7 +215,7 @@ If paywall has full-bleed hero image, add gradient overlay behind status bar tex
 
 ### Initial load
 
-Show skeleton or spinner immediately. Never blank screen >500ms.
+Show skeleton or spinner immediately. Never blank screen >500ms. A wall that does not arrive at all opens as a built-in screen that says the same: [flow-builder-field-guide.md](flow-builder-field-guide.md), "When the Wall Cannot Open".
 
 ### Purchase in flight
 
@@ -235,14 +235,17 @@ Specific copy:
 
 ### What works
 
-- Subtle hero animation (Lottie loop ≤3s)
-- Fade-in benefits sequentially (≤300ms each)
+- One slow loop behind the content: a small Lottie, or a seamless 10-12 s video under 1 MB with its first frame as the still
+- A quiet pulse of the buy button, about 4% every three seconds
 - Plan card selection state (≤200ms)
+- In your own native code only: benefits fading in (≤300ms each). In a provider builder never start an element hidden: if the SDK does not play the animation, the element never appears
+
+`Design Pattern`, no measured lift. Details: [flow-builder-field-guide.md](flow-builder-field-guide.md), "Weight and Motion".
 
 ### What hurts
 
 - Flashy intros (delay value perception)
-- Distracting background motion (eye doesn't land on CTA)
+- Fast or bright motion behind text (eye doesn't land on CTA); dim the picture where words lie on it
 - Animations that block interaction
 - Animations that don't respect Reduce Motion setting
 
