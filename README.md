@@ -67,9 +67,12 @@ Runtime behavior is intentionally smaller than this README: agents should start 
 
 ## 🖼️ Two screens, two rules
 
-| On a regular paywall, the sum charged is the largest | On a one-time offer, the discount is the largest |
-|---|---|
-| ![Wireframe of a regular paywall: a cross, the benefits, a yearly plan with $59.99 as the largest text, renewal terms, and a pinned button with legal links](docs/diagrams/regular-paywall.svg) | ![Wireframe of a one-time offer: a cross, minus 40% as the largest text, $35.99 today under it, the exact terms, a timer and one button with legal links](docs/diagrams/one-time-offer.svg) |
+On a regular paywall the sum charged is the largest text. On a one-time offer the discount is.
+
+<p align="center">
+<a href="docs/diagrams/regular-paywall.svg"><img src="docs/diagrams/regular-paywall.svg" width="49%" alt="Wireframe of a regular paywall: a cross, the benefits, a yearly plan with $59.99 as the largest text, renewal terms, and a pinned button with legal links"></a>
+<a href="docs/diagrams/one-time-offer.svg"><img src="docs/diagrams/one-time-offer.svg" width="49%" alt="Wireframe of a one-time offer: a cross, minus 40% as the largest text, $35.99 today under it, the exact terms, a timer and one button with legal links"></a>
+</p>
 
 Everything below the dashed line is pinned, the rest scrolls. Details: [screen-anatomy.md](modules/screen-anatomy.md), [flow-builder-field-guide.md](modules/flow-builder-field-guide.md). The second screen carries a review risk on iOS: read [one-time-offer.md](modules/one-time-offer.md) before you ship it.
 
