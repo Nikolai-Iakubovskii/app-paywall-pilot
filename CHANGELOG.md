@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 ### Added
-- `modules/one-time-offer.md`: the discount after a declined paywall. When to show it, what stands on it and what to leave out, the sum charged today larger than the percent and why, a discount for the first year only as its own store product on both stores, eligibility, words that follow the product, an honest deadline, old app builds, checklist. Routed from `SKILL.md`, `reference-routing.md`, Tree 5, a new Pareto card `one_time_offer_after_decline`, a golden prompt and audit checklist section 5b
+- `modules/one-time-offer.md`: the discount after a declined paywall. When to show it, what stands on it and what to leave out, its own rule of size (the discount is the largest thing, unlike on a regular paywall) and the review risk of it, a discount for the first year only as its own store product on both stores, eligibility, words that follow the product, an honest deadline, old app builds, checklist. Routed from `SKILL.md`, `reference-routing.md`, Tree 5, a new Pareto card `one_time_offer_after_decline`, a golden prompt and audit checklist section 5b
 - `modules/flow-builder-field-guide.md`: what to pin and what scrolls, headings drawn as pictures, every language, checking in the SDK you ship (host app, throwaway placement, empty and full cache), motion, a built-in screen for when the wall cannot open, picking the look from pictures first
 - Labels `Field Observation` and `Design Pattern` defined in `SKILL.md` and README: neither is a claim about conversion
 - 6 sources: Apple billed amount and introductory offers, Google Play offer terms and phases, one maintainer field observation

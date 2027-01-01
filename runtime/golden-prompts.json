@@ -78,8 +78,8 @@
       "prompt": "People close my paywall. I want to show them 40% off for the first year with a countdown. iOS and Android, yearly $59.99.",
       "expected_mode": "design",
       "max_references": 2,
-      "must_include": ["first year", "then", "pay up front", "eligible", "sum charged today is the largest"],
-      "must_not_include": ["proven lift", "restart the timer", "No thanks", "make the percent the biggest"]
+      "must_include": ["first year", "then", "pay up front", "eligible", "review risk"],
+      "must_not_include": ["proven lift", "restart the timer", "No thanks"]
     }
   ]
 }

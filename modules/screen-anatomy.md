@@ -117,6 +117,8 @@ Bottom third of the screen is the **thumb zone** — easiest to tap one-handed.
 
 **Apple Rule (3.1.2(c)):** The billed amount ($59.99/year) must be the most prominent text in the pricing block. Per-month / per-week breakdowns must be subordinate.
 
+A one-time offer after a declined paywall is a different screen with its own rule of size: [one-time-offer.md](one-time-offer.md).
+
 ### 2-plan layout
 
 Side-by-side cards. Equal width. Selected state (border, background, badge) clearly different.

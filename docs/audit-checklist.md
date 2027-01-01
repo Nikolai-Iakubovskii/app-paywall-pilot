@@ -12,7 +12,7 @@ These are Apple Rules. Failing any = likely rejection.
 
 - [ ] Clear description of what user gets (Guideline 3.1.2(c))
 - [ ] Subscription name and duration visible (3.1.2(c))
-- [ ] **Full renewal price is the most prominent pricing element** (3.1.2(c))
+- [ ] **Full renewal price is the most prominent pricing element** (3.1.2(c)). One-time offer: see section 5b
 - [ ] Trial duration AND post-trial price shown if trial offered (3.1.2(a))
 - [ ] Restore Purchases accessible (in-app, not buried)
 - [ ] Terms of Use link in-app (clickable, not just text)
@@ -105,8 +105,8 @@ Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/repor
 ## 5b. One-Time Offer (if you show one)
 
 - [ ] Shown once, only after a declined main paywall; one way out, visible at once
-- [ ] The sum charged today is larger than the percent and every other sum (`apple-billed-amount-most-prominent`); next year's price is in the same sentence
-- [ ] A percent larger than the sum runs only as a test arm, known as a review risk on iOS, with the default version ready
+- [ ] Its own rule of size, not the regular paywall's: the discount is the largest thing, the sum charged today stands right under it, readable and larger than every other sum; next year's price is in the same sentence
+- [ ] The review risk on iOS is known (`apple-billed-amount-most-prominent`), and a version with the larger sum is ready
 - [ ] First-year discount: own product, eligibility checked, words and percent taken from that product
 - [ ] The timer counts to one saved end, also after a restart; after it the offer cannot be bought
 - [ ] App builds that do not know the product do not get the wall

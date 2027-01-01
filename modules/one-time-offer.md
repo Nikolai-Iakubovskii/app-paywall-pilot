@@ -9,7 +9,7 @@ A discount shown once, after the user closed the main paywall. This file says wh
 ## The Short Version
 
 1. **Only after a declined main wall, once,** and never as a second full paywall in a row.
-2. **One offer, nothing else.** The sum charged today is the largest thing on the screen, the percent stands beside or below it and is smaller, then come the exact terms.
+2. **Its own rule of size.** On a regular paywall the sum charged is larger than any percent or breakdown price. On a one-time offer the **discount** is the largest thing: the price is one quiet, readable line, the exact terms stand right under it.
 3. **No benefits list, no ratings, one way out:** the cross.
 4. **A real deadline,** counting to the same end wherever the offer reopens.
 5. **A first-year discount is its own store product.** The words and the percent follow the product this person will really get.
@@ -30,11 +30,20 @@ A discount shown once, after the user closed the main paywall. This file says wh
 
 All `Design Pattern`. The user has just read the main wall, so this screen answers one question: what is different now?
 
+**Do not carry the regular paywall's layout over.** They are two screens with two rules:
+
+| | Regular paywall | One-time offer |
+|---|-----------------|----------------|
+| Question in the user's head | What do I get, and for how much? | What changed since I said no? |
+| Largest among price, percent and saving | The sum that will be charged | The discount |
+| Price | On the plan card, prominent | One quiet line, readable at a glance |
+| Benefits, ratings, plans | Yes | No: they were on the wall before |
+
 | Element | Rule |
 |---------|------|
-| Sum charged today | The largest thing on the screen: `$35.99` |
-| Discount | Beside or below the sum, and smaller: `−40%`. It may have color and a badge, not size |
-| Terms | Small print right under them, in full: "First year $35.99, then $59.99 a year. Cancel anytime." |
+| Discount | The largest thing on the screen: `−40%` |
+| Price | One quiet line right under it. Of all the **sums** on the screen, the one charged today is the largest |
+| Terms | Small print right under the price, in full: "First year $35.99, then $59.99 a year. Cancel anytime." |
 | Deadline | A timer with a label that says what ends |
 | Button | One action, takes the offer |
 | Way out | One cross, visible from the first second |
@@ -44,14 +53,16 @@ All `Design Pattern`. The user has just read the main wall, so this screen answe
 
 **Watch the result with care.** A bare discount can draw curious taps that end at the store's sheet. Judge it by purchases and money, not by taps. `Hypothesis`
 
-### Why the sum and not the percent
+### The price of this rule: a review risk on iOS
 
 - **Apple:** the amount that will be billed must be the most prominent pricing element; a saving compared with other plans belongs in a subordinate position and size. `Apple Rule` (3.1.2(c)) [`apple-billed-amount-most-prominent`]
 - **Google Play:** terms, cost, billing cycle and automatic renewal are disclosed without any extra action by the user. Showing only the introductory price, or an after-price that is hard to read, is listed as a violation. `Platform Capability` [`play-subscription-offer-terms`]
 
-So the default is: the sum is larger than the percent, in good contrast and at least 16 pt (field threshold, [docs/audit-checklist.md](../docs/audit-checklist.md), section 2), and next year's price stands in the same sentence, readable without zooming or scrolling.
+Apple writes about savings against weekly and monthly plans and does not name one-time discounts, but a reviewer can apply the rule to this screen too. An approved app elsewhere proves nothing about yours. Keep the risk small:
 
-**The opposite,** a huge `−40%` over a small price, is a review risk on iOS, not a neutral style choice. An approved app elsewhere proves nothing about yours. Try it only as arm B of a test, with the default ready to replace it on the day review objects. Whether it sells more is unknown. `Hypothesis`
+- the sum charged today directly under the percent, larger than every other sum, in good contrast, at least 16 pt (field threshold, [docs/audit-checklist.md](../docs/audit-checklist.md), section 2);
+- the next year's price in the same sentence, readable without zooming or scrolling;
+- a second version ready in which the sum is larger than the percent, for the day review objects. With a remote wall the swap needs no release.
 
 ---
 
@@ -120,7 +131,8 @@ else:
 
 - [ ] Opens once, after a decline, with a non-selling screen in between
 - [ ] Exactly one way out, visible at once
-- [ ] The sum charged today is larger than the percent and every other sum; next year's price is in the same sentence
+- [ ] The discount is the largest thing; the sum charged today stands right under it and is the largest sum; next year's price is in the same sentence
+- [ ] The version with the larger sum is ready in case review objects
 - [ ] Percent and prices come from the store, rounded down; checked in the cheapest and the most expensive country
 - [ ] Words checked for both products: first year only, and every year
 - [ ] A person who already used a trial or an introductory offer sees no discount
