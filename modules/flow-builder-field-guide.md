@@ -226,10 +226,11 @@ Remote is for everything you want to change without a release: the look, the wor
 `Design Pattern`: none of this is a measured lift. Test it in your own app.
 
 1. **Continue the tap.** A user who tapped a locked item should land on *that item*, with a button that names it. A general wall throws away the intent they just showed.
-2. **Use the user's own data as the picture.** Their last two weeks against the free limit says more than three benefit bullets. Three conditions:
+2. **Use the user's own data as the picture.** Their last two weeks against the free limit says more than three benefit bullets. Four conditions:
    - the number is true and comes from the same place as the rest of the app;
    - when the data says too little, show the general wall instead;
-   - the wall still works when the value never arrives.
+   - the wall still works when the value never arrives;
+   - what else the plan includes stays readable. In one of our tests a wall built around the user's own number, with the other benefits pushed into one small line, earned less than the general wall: fewer people took the year. `Operator Insight`, one app.
 3. **Headline = what changes for the user. Button = that benefit as an action.** "Count my steps", not "Go Premium". The billed amount stays on the plan card, where the store expects it.
 4. **Help the choice on the card:** real saving in percent, price per week in a smaller line, how many people it covers.
 5. **Say who has to pay.** If only the host of a group feature needs a subscription, say so. It removes the main objection and is rarely written anywhere.
