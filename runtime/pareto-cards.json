@@ -299,13 +299,13 @@
         "which product carries the discount, or none yet"
       ],
       "question_template": "Send: 1) platforms + provider, 2) yearly price and the discounted one, 3) is there a free trial in the same subscription group.",
-      "default_action": "One screen, one plan: the discount is the big thing, the sum charged today stands right under it, then the full terms, one button, one cross. Once, after a decline, with a non-selling screen in between. Percent and words come from the product this person can get. A timer only if the end is real. Name the iOS review risk of a percent larger than the price and give the safer version.",
+      "default_action": "One screen, one plan: the sum charged today is the largest thing, the percent stands beside or below it and is smaller, then the full terms, one button, one cross. Once, after a decline, with a non-selling screen in between. Percent and words come from the product this person can get. A timer only if the end is real. If the user wants the percent larger than the sum, name the iOS review risk and offer it only as a test arm.",
       "output_contract": [
         "When it opens and when it does not",
         "Screen spec and copy",
         "Store product setup on each platform",
         "Who is not eligible and what they see",
-        "Review risk and the safer version",
+        "Review risk, if the percent is to be larger than the sum",
         "Test plan",
         "Sources"
       ],

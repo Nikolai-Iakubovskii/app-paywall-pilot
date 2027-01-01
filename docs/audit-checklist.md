@@ -105,8 +105,8 @@ Source: Adapty State of Paywalls 2026, https://adapty.io/state-of-paywalls/repor
 ## 5b. One-Time Offer (if you show one)
 
 - [ ] Shown once, only after a declined main paywall; one way out, visible at once
-- [ ] The sum charged today is the largest sum and stands directly under the discount; next year's price is in the same sentence
-- [ ] You know that a percent larger than the price is a review risk on iOS (`apple-billed-amount-most-prominent`), and have a second version ready
+- [ ] The sum charged today is larger than the percent and every other sum (`apple-billed-amount-most-prominent`); next year's price is in the same sentence
+- [ ] A percent larger than the sum runs only as a test arm, known as a review risk on iOS, with the default version ready
 - [ ] First-year discount: own product, eligibility checked, words and percent taken from that product
 - [ ] The timer counts to one saved end, also after a restart; after it the offer cannot be bought
 - [ ] App builds that do not know the product do not get the wall
