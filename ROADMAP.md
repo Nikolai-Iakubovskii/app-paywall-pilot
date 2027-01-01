@@ -1,7 +1,7 @@
 # Roadmap
 
 <!-- meta:block roadmap_header -->
-**Version:** 4.0.0 (framework)
+**Version:** 4.1.0 (framework)
 **Last updated:** 2027-01-01
 <!-- /meta:block -->
 
@@ -9,7 +9,7 @@ Paywall Pilot started as a single Claude Code skill for in-app paywalls (v1.0–
 
 ---
 
-## Current state (v4.0.0)
+## Current state (v4.1.0)
 
 ### Domain: Paywall (flagship, production-ready)
 - Validated deep-dive modules under `modules/`

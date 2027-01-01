@@ -2,7 +2,12 @@
 
 ## [Unreleased]
 
+## [4.1.0] -- 2027-01-01
+
+**Paywalls on real phones, and the one-time offer.** No breaking changes: every v4.0 path still works.
+
 ### Added
+- `docs/diagrams/`: two wireframes, the regular paywall and the one-time offer. Shown in README, `screen-anatomy.md` and `one-time-offer.md`
 - `modules/one-time-offer.md`: the discount after a declined paywall. When to show it, what stands on it and what to leave out, its own rule of size (the discount is the largest thing, unlike on a regular paywall) and the review risk of it, a discount for the first year only as its own store product on both stores, eligibility, words that follow the product, an honest deadline, old app builds, checklist. Routed from `SKILL.md`, `reference-routing.md`, Tree 5, a new Pareto card `one_time_offer_after_decline`, a golden prompt and audit checklist section 5b
 - `modules/flow-builder-field-guide.md`: what to pin and what scrolls, headings drawn as pictures, every language, checking in the SDK you ship (host app, throwaway placement, empty and full cache), motion, a built-in screen for when the wall cannot open, picking the look from pictures first
 - Labels `Field Observation` and `Design Pattern` defined in `SKILL.md` and README: neither is a claim about conversion
@@ -11,12 +16,15 @@
 - 8 sources: Android 14/15/16 text and system-bar changes, Adapty layouts, load timeout, custom-tag fallback and default audience, one maintainer field observation
 - Adapty State of Paywalls 2026 (78,000 paywalls, 30,000+ apps; https://adapty.io/state-of-paywalls/report/): 10 sources `adapty-sop-2026-*`; Tree 0 "where is the money leaking" (paywall view → trial, trial → paid); first-hour and trial-explainer steps and trial length by plan in Tree 3; per-market test order and design-win lift in Tree 7; regional conversion, prices and top-10% thresholds in `localization.md`; audit checklist section 5a
 - `docs/compliance-watchlist-2026.md`: dated 2026 store/law changes for subscriptions (EU withdrawal function, UK DMCCA, Apple multiseat, Play Billing 8, Play chargebacks, eligibility discounts, Digital Fairness Act) and six pre-submission code scans; routed from `compliance` mode, Tree 8 and the audit checklist
+- `runtime/`: input contracts, reference routing, Pareto cards and golden prompts for AI agents, plus `tools/source_lookup.py` to find a source by ID or by question
+- Store updates of mid-2026 in Android parity, localization, pricing psychology, cohort analysis, copy library and the toggle-paywall migration
 - `framework-meta.json` as single source of truth for version, counts, canonical research brief, and calculator paths
 - `tools/sync_repo_meta.py` + `.github/scripts/validate_repo_meta.py` to keep top-level docs aligned with repo facts
 - `tools/ltv_calculator.py` as importable calculator module with strict validation
 - `tests/test_ltv_calculator.py` for calculator regression coverage
 
 ### Changed
+- `SKILL.md` is a thin core: details moved to modules and `runtime/`, loaded on demand
 - Corrected by newer field work: native renders are no longer enough as the last check; benefits that fade in are for native code only, never in a provider builder; the hero loop is no longer capped at 3 s; a decline line is dropped where a cross is visible; legal links are pinned under the button; an offer after a closed paywall may be a full screen if a non-selling one stands between
 - README / SKILL / ROADMAP now point to `outputs/2026-paywall-research-v2.md` as canonical brief; legacy brief kept for history
 - SKILL taxonomy corrected from "three axes" to four axes

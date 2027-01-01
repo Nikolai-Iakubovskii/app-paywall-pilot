@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 696" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Regular paywall</title>
+<desc id="d">Wireframe of a phone screen: a cross, a headline, three benefits, a yearly plan at $59.99 in the largest type with $5.00 a month and save 37% smaller below it, a monthly plan at $7.99, renewal terms, and a button with Restore, Terms and Privacy pinned at the bottom.</desc>
+<rect x="1" y="1" width="798" height="694" rx="20" fill="#F7F8FB" stroke="#D5DAE3" stroke-width="2"/>
+<text x="34" y="54" font-size="28" font-weight="700" fill="#1F2430" text-anchor="start">Regular paywall</text>
+<rect x="34" y="84" width="324" height="576" rx="34" fill="#FFFFFF" stroke="#1F2430" stroke-width="3"/>
+<path d="M312 114l16 16m0 -16l-16 16" stroke="#1F2430" stroke-width="3" stroke-linecap="round"/>
+<text x="58" y="176" font-size="26" font-weight="700" fill="#1F2430" text-anchor="start">Your plan is ready</text>
+<rect x="58" y="192" width="190" height="12" rx="6" fill="#D5DAE3"/>
+<path d="M60 240l6 6l11 -12" fill="none" stroke="#3559E0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="234" width="210" height="12" rx="6" fill="#D5DAE3"/>
+<path d="M60 270l6 6l11 -12" fill="none" stroke="#3559E0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="264" width="176" height="12" rx="6" fill="#D5DAE3"/>
+<path d="M60 300l6 6l11 -12" fill="none" stroke="#3559E0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="294" width="226" height="12" rx="6" fill="#D5DAE3"/>
+<rect x="54" y="334" width="284" height="92" rx="16" fill="#FFFFFF" stroke="#3559E0" stroke-width="3"/>
+<text x="72" y="375" font-size="19" font-weight="600" fill="#1F2430" text-anchor="start">Yearly</text>
+<text x="320" y="378" font-size="33" font-weight="700" fill="#1F2430" text-anchor="end">$59.99</text>
+<text x="320" y="408" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="end">$5.00 a month  ·  save 37%</text>
+<rect x="54" y="438" width="284" height="50" rx="16" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="2"/>
+<text x="72" y="469" font-size="17" font-weight="500" fill="#5B6475" text-anchor="start">Monthly</text>
+<text x="320" y="469" font-size="18" font-weight="600" fill="#5B6475" text-anchor="end">$7.99</text>
+<text x="196.0" y="518" font-size="13.2" font-weight="400" fill="#5B6475" text-anchor="middle">Renews every year at $59.99. Cancel anytime.</text>
+<path d="M48 536H344" stroke="#5B6475" stroke-width="2" stroke-dasharray="5 6"/>
+<rect x="54" y="552" width="284" height="54" rx="16" fill="#1F2430"/>
+<text x="196.0" y="586" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Continue</text>
+<text x="196.0" y="635" font-size="14" font-weight="400" fill="#5B6475" text-anchor="middle">Restore  ·  Terms  ·  Privacy</text>
+<circle cx="284" cy="122" r="14" fill="#3559E0"/><text x="284" y="128" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="365" cy="270" r="14" fill="#3559E0"/><text x="365" y="276" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="365" cy="368" r="14" fill="#3559E0"/><text x="365" y="374" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="365" cy="514" r="14" fill="#3559E0"/><text x="365" y="520" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="365" cy="579" r="14" fill="#3559E0"/><text x="365" y="585" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="404" cy="106" r="14" fill="#3559E0"/><text x="404" y="112" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="430" y="113" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">One clear way out</text>
+<text x="430" y="141" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">A cross, visible from the start.</text>
+<circle cx="404" cy="200" r="14" fill="#3559E0"/><text x="404" y="206" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="430" y="207" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">What this person gets</text>
+<text x="430" y="235" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">Their own goal first, then</text>
+<text x="430" y="261" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">everything the plan includes.</text>
+<circle cx="404" cy="320" r="14" fill="#3559E0"/><text x="404" y="326" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="430" y="327" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">The sum charged is the largest</text>
+<text x="430" y="355" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">Price per month and the percent</text>
+<text x="430" y="381" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">stand beside it, smaller.</text>
+<circle cx="404" cy="440" r="14" fill="#3559E0"/><text x="404" y="446" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="430" y="447" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">Renewal in plain words</text>
+<text x="430" y="475" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">Right next to the price.</text>
+<circle cx="404" cy="534" r="14" fill="#3559E0"/><text x="404" y="540" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="430" y="541" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">Pinned: button and links</text>
+<text x="430" y="569" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">The rest scrolls, so a small</text>
+<text x="430" y="595" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">phone never loses the button.</text>
+</svg>

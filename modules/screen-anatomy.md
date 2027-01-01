@@ -101,6 +101,10 @@ Bottom third of the screen is the **thumb zone** — easiest to tap one-handed.
 
 ## Pricing Block Anatomy
 
+![Wireframe of a regular paywall: a cross, the benefits, a yearly plan with $59.99 as the largest text, renewal terms, and a pinned button with legal links](../docs/diagrams/regular-paywall.svg)
+
+Everything below the dashed line is pinned, the rest scrolls.
+
 ### Plan card layout
 
 ```

@@ -30,6 +30,10 @@ A discount shown once, after the user closed the main paywall. This file says wh
 
 All `Design Pattern`. The user has just read the main wall, so this screen answers one question: what is different now?
 
+![Wireframe of a one-time offer: a cross, minus 40% as the largest text, $35.99 today under it, the exact terms, a timer and one button with legal links](../docs/diagrams/one-time-offer.svg)
+
+Everything below the dashed line is pinned, the rest scrolls. The review risk of this layout is right below.
+
 **Do not carry the regular paywall's layout over.** They are two screens with two rules:
 
 | | Regular paywall | One-time offer |

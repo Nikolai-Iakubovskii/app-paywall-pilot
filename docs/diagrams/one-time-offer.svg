@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 696" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">One-time offer</title>
+<desc id="d">Wireframe of a phone screen shown once after a declined paywall: a cross, minus 40% in the largest type, $35.99 today under it, the terms First year $35.99, then $59.99 a year, Cancel anytime, a timer, and one button with Restore, Terms and Privacy pinned at the bottom.</desc>
+<rect x="1" y="1" width="798" height="694" rx="20" fill="#F7F8FB" stroke="#D5DAE3" stroke-width="2"/>
+<text x="34" y="54" font-size="28" font-weight="700" fill="#1F2430" text-anchor="start">One-time offer</text>
+<rect x="34" y="84" width="324" height="576" rx="34" fill="#FFFFFF" stroke="#1F2430" stroke-width="3"/>
+<path d="M312 114l16 16m0 -16l-16 16" stroke="#1F2430" stroke-width="3" stroke-linecap="round"/>
+<text x="196.0" y="202" font-size="18" font-weight="600" fill="#5B6475" text-anchor="middle">One-time offer</text>
+<text x="196.0" y="298" font-size="88" font-weight="800" fill="#1F2430" text-anchor="middle">−40%</text>
+<text x="196.0" y="358" font-size="27" font-weight="600" fill="#1F2430" text-anchor="middle">$35.99 today</text>
+<text x="196.0" y="394" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="middle">First year $35.99, then $59.99 a year.</text>
+<text x="196.0" y="415" font-size="14.5" font-weight="400" fill="#5B6475" text-anchor="middle">Cancel anytime.</text>
+<rect x="86" y="470" width="220" height="52" rx="16" fill="#EEF1F6"/>
+<text x="196.0" y="503" font-size="19" font-weight="600" fill="#1F2430" text-anchor="middle">Offer ends in 09:41</text>
+<path d="M48 440H344" stroke="#5B6475" stroke-width="2" stroke-dasharray="5 6"/>
+<rect x="54" y="552" width="284" height="54" rx="16" fill="#1F2430"/>
+<text x="196.0" y="586" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Claim the offer</text>
+<text x="196.0" y="635" font-size="14" font-weight="400" fill="#5B6475" text-anchor="middle">Restore  ·  Terms  ·  Privacy</text>
+<circle cx="284" cy="122" r="14" fill="#3559E0"/><text x="284" y="128" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<circle cx="365" cy="270" r="14" fill="#3559E0"/><text x="365" y="276" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<circle cx="365" cy="349" r="14" fill="#3559E0"/><text x="365" y="355" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<circle cx="365" cy="402" r="14" fill="#3559E0"/><text x="365" y="408" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<circle cx="365" cy="496" r="14" fill="#3559E0"/><text x="365" y="502" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<circle cx="404" cy="106" r="14" fill="#3559E0"/><text x="404" y="112" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="430" y="113" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">One clear way out</text>
+<text x="430" y="141" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">A cross. No “No thanks” line.</text>
+<circle cx="404" cy="200" r="14" fill="#3559E0"/><text x="404" y="206" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="430" y="207" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">The discount is the largest</text>
+<text x="430" y="235" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">It answers the only question:</text>
+<text x="430" y="261" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">what changed since I said no?</text>
+<circle cx="404" cy="320" r="14" fill="#3559E0"/><text x="404" y="326" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="430" y="327" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">The sum charged today</text>
+<text x="430" y="355" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">Right under the percent, larger</text>
+<text x="430" y="381" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">than any other sum.</text>
+<circle cx="404" cy="440" r="14" fill="#3559E0"/><text x="404" y="446" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="430" y="447" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">Exact terms, in full</text>
+<text x="430" y="475" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">This year, then every next year.</text>
+<circle cx="404" cy="534" r="14" fill="#3559E0"/><text x="404" y="540" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="430" y="541" font-size="21" font-weight="700" fill="#1F2430" text-anchor="start">A deadline that is real</text>
+<text x="430" y="569" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">The same end after a restart.</text>
+<text x="430" y="595" font-size="20" font-weight="400" fill="#5B6475" text-anchor="start">Not true? Drop the timer.</text>
+</svg>

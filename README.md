@@ -9,7 +9,7 @@
 
 <br>
 
-[![Version](https://img.shields.io/badge/Version-4.0.0-brightgreen?style=for-the-badge)](https://github.com/Nikolai-Iakubovskii/app-paywall-pilot/releases)
+[![Version](https://img.shields.io/badge/Version-4.1.0-brightgreen?style=for-the-badge)](https://github.com/Nikolai-Iakubovskii/app-paywall-pilot/releases)
 [![Platform](https://img.shields.io/badge/Platform-iOS_%7C_Android-blue?style=for-the-badge)](#)
 [![Framework](https://img.shields.io/badge/Framework-Paywall-black?style=for-the-badge)](ROADMAP.md)
 [![Modules](https://img.shields.io/badge/Modules-18-purple?style=for-the-badge)](modules/)
@@ -64,6 +64,14 @@ Runtime behavior is intentionally smaller than this README: agents should start 
 | See a worked audit example | **Reference** ([`examples/`](examples/)) |
 
 ---
+
+## 🖼️ Two screens, two rules
+
+| On a regular paywall, the sum charged is the largest | On a one-time offer, the discount is the largest |
+|---|---|
+| ![Wireframe of a regular paywall: a cross, the benefits, a yearly plan with $59.99 as the largest text, renewal terms, and a pinned button with legal links](docs/diagrams/regular-paywall.svg) | ![Wireframe of a one-time offer: a cross, minus 40% as the largest text, $35.99 today under it, the exact terms, a timer and one button with legal links](docs/diagrams/one-time-offer.svg) |
+
+Everything below the dashed line is pinned, the rest scrolls. Details: [screen-anatomy.md](modules/screen-anatomy.md), [flow-builder-field-guide.md](modules/flow-builder-field-guide.md). The second screen carries a review risk on iOS: read [one-time-offer.md](modules/one-time-offer.md) before you ship it.
 
 ---
 
@@ -557,7 +565,7 @@ Paywall is the **flagship domain**. Framework will expand into adjacent subscrip
 
 | Priority | Domain | Status | Release |
 |----------|--------|--------|---------|
-| — | **Paywall** | ✅ Production (v4.0, flagship domain) | Shipped |
+| — | **Paywall** | ✅ Production (v4.1, flagship domain) | Shipped |
 | 1 | **Onboarding** (patterns, copy, teardowns, compliance, metrics) | 📋 Planned | v5.0 |
 | 2 | **Retention & Lifecycle** (habit loops, streaks, churn prevention, dunning) | 📋 Planned | v6.0 |
 | 3 | **Growth & Acquisition** (ASO, ASA, paid UA, web2app, attribution) | 📋 Planned | v7.0 |
@@ -572,7 +580,8 @@ The 20-concept academic foundation (Kahneman + Layer 2) already applies cross-do
 
 ## What's New
 
-- **v4.0.0** (current): **Reframed as Framework.** Positioning upgraded from "single Claude skill" to "4-layer framework" (Skill + Knowledge + Tool + Reference). New [ROADMAP.md](ROADMAP.md) documents planned expansion to Onboarding, Retention, Growth, Pricing, Reviews domains. No breaking changes — all v3.x installations continue to work.
+- **v4.1.0** (current): **Paywalls on real phones, and the one-time offer.** Two new modules: [flow-builder-field-guide.md](modules/flow-builder-field-guide.md) (what breaks after a remote paywall leaves the builder) and [one-time-offer.md](modules/one-time-offer.md) (the discount after a declined paywall, with its own rule of size). First wireframes. Adapty State of Paywalls 2026, a dated [compliance watchlist](docs/compliance-watchlist-2026.md), runtime contracts for AI agents. 112 sources instead of 79. No breaking changes.
+- **v4.0.0**: **Reframed as Framework.** Positioning upgraded from "single Claude skill" to "4-layer framework" (Skill + Knowledge + Tool + Reference). New [ROADMAP.md](ROADMAP.md) documents planned expansion to Onboarding, Retention, Growth, Pricing, Reviews domains. No breaking changes — all v3.x installations continue to work.
 - **v3.8.0**: **Academic foundation Layer 2.** Added 9 additional rigorous behavioral-science concepts to pricing-psychology.md beyond the Kahneman base — Fogg B=MAT, Iyengar Choice Overload (jam study), IKEA Effect, Hyperbolic Discounting (Laibson), Goal-Gradient (Kivetz), Negativity Bias (Baumeister 2001), Costly Signaling (Spence/Nobel), Reactance Theory (Brehm), Sunk Cost (Arkes & Blumer). Plus explicit warning on ego-depletion replication failure (Hagger 2016 + Vohs 2016 multi-lab studies). 11 new sources.json academic entries. Total academic concepts: 20.
 - **v3.7.0**: **Kahneman foundation expansion.** Added 11 Kahneman concepts to pricing-psychology.md, each mapped to a specific paywall design choice: Prospect Theory & Loss Aversion, Anchoring (1974), System 1/2, Endowment Effect, Peak-End Rule, Default Effect, Mental Accounting, WYSIATI, Substitution Heuristic, Planning Fallacy, Hedonic Adaptation. Cross-referenced from copy-library, decision-trees, screen-anatomy, glossary. 11 new sources.json entries (academic class).
 - **v3.6.0**: Data refresh — ChatGPT teardown updated to current 6-tier pricing structure (Free/Go/Plus/Pro/Business/Enterprise) without model-version trivia. Redesigned README header with concrete jobs-to-be-done table.
